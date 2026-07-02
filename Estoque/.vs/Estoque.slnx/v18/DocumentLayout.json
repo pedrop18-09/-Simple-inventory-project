@@ -1,0 +1,616 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\dtos\\audit\\auditresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\dtos\\audit\\auditresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\migrations\\20260701233837_adddescriptiontoaudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\migrations\\20260701233837_adddescriptiontoaudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\models\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\models\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\repositories\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\repositories\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\dtos\\product\\productrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\dtos\\product\\productrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\controllers\\suppliercontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\controllers\\suppliercontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\dtos\\supplier\\supplierresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\dtos\\supplier\\supplierresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\dtos\\product\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\dtos\\product\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\enums\\unitmeasurement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\enums\\unitmeasurement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\dtos\\category\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\dtos\\category\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\repositories\\supplierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\repositories\\supplierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\interfaces\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\interfaces\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\services\\interfaces\\isupplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\services\\interfaces\\isupplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\dtos\\supplier\\supplierrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\dtos\\supplier\\supplierrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\repositories\\interfaces\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\repositories\\interfaces\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\dtos\\category\\categoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\dtos\\category\\categoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|c:\\users\\pedro p\\source\\repos\\estoque\\estoque\\estoque.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F3D59A75-4991-E933-B7C4-89C4A7B64AB1}|Estoque\\Estoque.csproj|solutionrelative:estoque\\estoque.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260701233837_AddDescriptionToAudit.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Migrations\\20260701233837_AddDescriptionToAudit.cs",
+              "RelativeDocumentMoniker": "Estoque\\Migrations\\20260701233837_AddDescriptionToAudit.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Migrations\\20260701233837_AddDescriptionToAudit.cs",
+              "RelativeToolTip": "Estoque\\Migrations\\20260701233837_AddDescriptionToAudit.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T17:11:14.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SupplierService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\SupplierService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\SupplierService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\SupplierService.cs",
+              "RelativeToolTip": "Estoque\\Services\\SupplierService.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAUwG4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T17:58:22.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Audit.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Audit.cs",
+              "RelativeDocumentMoniker": "Estoque\\Models\\Audit.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Audit.cs",
+              "RelativeToolTip": "Estoque\\Models\\Audit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:15:58.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Estoque\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Estoque\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T13:59:50.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\ProductService.cs",
+              "RelativeToolTip": "Estoque\\Services\\ProductService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAADwv6IAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T14:58:23.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\AuditService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\AuditService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\AuditService.cs",
+              "RelativeToolTip": "Estoque\\Services\\AuditService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:27:46.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "Estoque\\Controllers\\AuditController.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "Estoque\\Controllers\\AuditController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T17:15:30.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Product\\ProductRequestDto.cs",
+              "RelativeDocumentMoniker": "Estoque\\Dtos\\Product\\ProductRequestDto.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Product\\ProductRequestDto.cs",
+              "RelativeToolTip": "Estoque\\Dtos\\Product\\ProductRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:06:22.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\appsettings.json",
+              "RelativeDocumentMoniker": "Estoque\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\appsettings.json",
+              "RelativeToolTip": "Estoque\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-27T23:10:28.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuditResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Audit\\AuditResponseDto.cs",
+              "RelativeDocumentMoniker": "Estoque\\Dtos\\Audit\\AuditResponseDto.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Audit\\AuditResponseDto.cs",
+              "RelativeToolTip": "Estoque\\Dtos\\Audit\\AuditResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:07:51.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "Estoque\\Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:19:09.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Program.cs",
+              "RelativeDocumentMoniker": "Estoque\\Program.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Program.cs",
+              "RelativeToolTip": "Estoque\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:45:06.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Estoque\\Services\\CategoryService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAiwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:43:15.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SupplierControllers.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\SupplierControllers.cs",
+              "RelativeDocumentMoniker": "Estoque\\Controllers\\SupplierControllers.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\SupplierControllers.cs",
+              "RelativeToolTip": "Estoque\\Controllers\\SupplierControllers.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAMwEsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T13:33:31.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuditRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\AuditRepository.cs",
+              "RelativeDocumentMoniker": "Estoque\\Repositories\\AuditRepository.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\AuditRepository.cs",
+              "RelativeToolTip": "Estoque\\Repositories\\AuditRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T14:38:09.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Estoque\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Estoque\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwEQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:39:49.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Estoque\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Estoque\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T13:33:23.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "Estoque\\Models\\Supplier.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Supplier.cs",
+              "RelativeToolTip": "Estoque\\Models\\Supplier.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:47:36.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Estoque\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Estoque\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T13:50:13.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Estoque\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Category.cs",
+              "RelativeToolTip": "Estoque\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T19:49:13.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SupplierResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Supplier\\SupplierResponseDto.cs",
+              "RelativeDocumentMoniker": "Estoque\\Dtos\\Supplier\\SupplierResponseDto.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Supplier\\SupplierResponseDto.cs",
+              "RelativeToolTip": "Estoque\\Dtos\\Supplier\\SupplierResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:07:26.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnitMeasurement.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Enums\\UnitMeasurement.cs",
+              "RelativeDocumentMoniker": "Estoque\\Enums\\UnitMeasurement.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Enums\\UnitMeasurement.cs",
+              "RelativeToolTip": "Estoque\\Enums\\UnitMeasurement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:52:34.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Category\\CategoryResponseDto.cs",
+              "RelativeDocumentMoniker": "Estoque\\Dtos\\Category\\CategoryResponseDto.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Category\\CategoryResponseDto.cs",
+              "RelativeToolTip": "Estoque\\Dtos\\Category\\CategoryResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T14:20:51.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Product\\ProductResponseDto.cs",
+              "RelativeDocumentMoniker": "Estoque\\Dtos\\Product\\ProductResponseDto.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Product\\ProductResponseDto.cs",
+              "RelativeToolTip": "Estoque\\Dtos\\Product\\ProductResponseDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:02:02.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Estoque\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Estoque\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:48:41.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Estoque\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Models\\Product.cs",
+              "RelativeToolTip": "Estoque\\Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T19:42:48.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SupplierRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\SupplierRepository.cs",
+              "RelativeDocumentMoniker": "Estoque\\Repositories\\SupplierRepository.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\SupplierRepository.cs",
+              "RelativeToolTip": "Estoque\\Repositories\\SupplierRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T14:18:45.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAuditService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\IAuditService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\Interfaces\\IAuditService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\IAuditService.cs",
+              "RelativeToolTip": "Estoque\\Services\\Interfaces\\IAuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:26:47.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Estoque\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIAwwAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:19:35.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ISupplierService.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\ISupplierService.cs",
+              "RelativeDocumentMoniker": "Estoque\\Services\\Interfaces\\ISupplierService.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Services\\Interfaces\\ISupplierService.cs",
+              "RelativeToolTip": "Estoque\\Services\\Interfaces\\ISupplierService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:20:19.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Estoque\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Estoque\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA5wCwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T14:27:27.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SupplierRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Supplier\\SupplierRequestDto.cs",
+              "RelativeDocumentMoniker": "Estoque\\Dtos\\Supplier\\SupplierRequestDto.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Supplier\\SupplierRequestDto.cs",
+              "RelativeToolTip": "Estoque\\Dtos\\Supplier\\SupplierRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:07:04.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAuditRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "RelativeDocumentMoniker": "Estoque\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "RelativeToolTip": "Estoque\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T13:56:35.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Estoque\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "Estoque\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T13:52:17.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoryRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Category\\CategoryRequestDto.cs",
+              "RelativeDocumentMoniker": "Estoque\\Dtos\\Category\\CategoryRequestDto.cs",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Dtos\\Category\\CategoryRequestDto.cs",
+              "RelativeToolTip": "Estoque\\Dtos\\Category\\CategoryRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:36:45.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Estoque.http",
+              "DocumentMoniker": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Estoque.http",
+              "RelativeDocumentMoniker": "Estoque\\Estoque.http",
+              "ToolTip": "C:\\Users\\Pedro P\\source\\repos\\Estoque\\Estoque\\Estoque.http",
+              "RelativeToolTip": "Estoque\\Estoque.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-28T13:12:48.06Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
